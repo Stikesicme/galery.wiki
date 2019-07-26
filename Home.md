@@ -1,0 +1,1 @@
+![banner_pmb](https://stikesicme-jbg.ac.id:2083/cpsess3342014765/viewer/home%2fstikes01%2fpublic_html%2fgallery/pmb.png)
